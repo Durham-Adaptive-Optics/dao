@@ -43,7 +43,7 @@ The following package should be installed
 pip install posix_ipc zmq protobuf==3.20.0 astropy python-statemachine statemachine redis sphinx screeninfo matplotlib pyqtgraph
 ```
 
-# Environment
+## Environment
 ```
 export DAOROOT=$HOME/DAOROOT
 export DAODATA=$HOME/DAODATA
@@ -51,6 +51,10 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$DAOROOT/lib:$DAOROOT/lib64
 export PATH=$PATH:$HOME/bin:$HOME/DAOROOT/bin
 export PYTHONPATH=$PYTHONPATH:$DAOROOT/python
 export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$DAOROOT/lib/pkgconfig
-
-
+```
+## Build
+```
+git clone --recurse-submodules git@github.com:Durham-Adaptive-Optics/dao.git
+waf configure build install
+```
 
