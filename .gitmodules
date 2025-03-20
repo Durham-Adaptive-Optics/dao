@@ -1,0 +1,6 @@
+[submodule "daoBase"]
+	path = daoBase
+	url = git@github.com:Durham-Adaptive-Optics/daoBase.git
+[submodule "daoTools"]
+	path = daoTools
+	url = git@github.com:Durham-Adaptive-Optics/daoTools.git
