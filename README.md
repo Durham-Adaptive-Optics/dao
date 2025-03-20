@@ -55,6 +55,7 @@ export PKG_CONFIG_PATH=$PKG_CONFIG_PATH:$DAOROOT/lib/pkgconfig
 ## Build
 ```
 git clone --recurse-submodules git@github.com:Durham-Adaptive-Optics/dao.git
+cd dao
 waf configure build install
 ```
 
