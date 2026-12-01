@@ -1,0 +1,31 @@
+# Portable Python env for daoBase / daoTools (linux / wsl / macos), created by install.sh.
+# Solved with micromamba (fast). Binary-heavy packages via conda-forge;
+# pure-Python extras via pip to keep the solve small.
+# Do NOT add libprotobuf / protobuf / libgrpc: daoBase builds with the system protoc,
+# and install.sh installs the pip protobuf that matches it.
+name: dao
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - astropy
+  - h5py
+  - pyqt=5
+  - pyqtgraph
+  - pyyaml
+  - tornado
+  - psutil
+  - click
+  - pip:
+      - posix_ipc
+      - pyzmq
+      - protobuf==3.20.3
+      - python-statemachine
+      - redis
+      - screeninfo
+      - tqdm
